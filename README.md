@@ -31,8 +31,8 @@ research, and engineering projects.
 
 | Project | Tools |
 |---|---|
-| [Rankine Cycle Pressure Optimization for Maximum Efficiency](YOUR_PROJECT_LINK) | Aspen HYSYS |
-| [Two-Dimensional Heat Transfer Analysis in a Fin](YOUR_PROJECT_LINK) | MATLAB |
+| [Rankine Cycle Pressure Optimization for Maximum Efficiency](https://github.com/MMahdi-Sadeghi/Rankine-Cycle-Pressure-Optimization-for-Maximum-Efficiency) | Aspen HYSYS |
+| [Two-Dimensional Heat Transfer Analysis in a Fin](https://github.com/MMahdi-Sadeghi/Two-Dimensional-Heat-Transfer-Analysis-in-a-Fin) | MATLAB |
 | [Reheat Rankine Cycle Simulation and Pressure Optimization](https://github.com/MMahdi-Sadeghi/Reheat-Rankine-Cycle-Simulation-and-Pressure-Optimization) | Aspen HYSYS |
 
 ## 🔬 Research Interests
