@@ -1,6 +1,6 @@
 ## 👨‍🔬 About Me
 
-I'm a Chemical Engineering student/graduate interested in
+I'm a Chemical Engineering student interested in
 process engineering, computational modeling, and research.
 
 I enjoy solving engineering problems through scientific
@@ -8,9 +8,7 @@ analysis, process simulation, and engineering software.
 
 - 🎓 Background: Chemical Engineering
 - 🔬 Interests: Process Simulation, Process Design & Research
-- 💻 Tools: [Software 1], [Software 2], [Software 3]
-- 📚 Interested in: [Your Research Interests]
-- 🌱 Currently learning: [Your Current Learning Focus]
+- 💻 Tools: Aspen Hysys, Matlab, Comsol
 
 ## 🧪 Technical Skills & Software
 
@@ -19,26 +17,23 @@ analysis, process simulation, and engineering software.
 - Aspen HYSYS
 - MATLAB
 - COMSOL Multiphysics
-- AutoCAD
 
 **Other Skills**
 - Technical Report Writing
 - Engineering Calculations
 - Process Modeling
 - Scientific Research
-- Data Analysis
 
 ## 📂 Selected Projects
 
 Here you can find a collection of my academic,
 research, and engineering projects.
 
-| Project | Description | Tools |
-|---|---|---|
-| [Project 1](YOUR_PROJECT_LINK) | [Short description] | Aspen Plus |
-| [Project 2](YOUR_PROJECT_LINK) | [Short description] | MATLAB |
-| [Project 3](YOUR_PROJECT_LINK) | [Short description] | COMSOL |
-| [Project 4](YOUR_PROJECT_LINK) | [Short description] | Research |
+| Project | Tools |
+|--|---|
+| [Flare Gas Recovery and Optimization](YOUR_PROJECT_LINK) | Aspen HYSYS |
+| [Two-Dimensional Heat Transfer Analysis in a Fin](YOUR_PROJECT_LINK) | MATLAB |
+| [Simulation-Based Optimization of Cycle Pressure for Maximum Efficiency](YOUR_PROJECT_LINK) | Aspen HYSYS |
 
 ## 🔬 Research Interests
 
@@ -51,28 +46,10 @@ research, and engineering projects.
 
 ## 📫 Contact
 
-- 📧 Email: [YOUR EMAIL]
-- 💼 LinkedIn: [YOUR LINKEDIN]
-- 🐙 GitHub: [YOUR GITHUB PROFILE]
+- 📧 Email: [sadeghimm85@gmail.com]
 
 ---
 
 <p align="center">
   <i>Engineering ideas into practical solutions.</i>
 </p>
-
-
-<!--
-**MMahdi-Sadeghi/MMahdi-Sadeghi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
