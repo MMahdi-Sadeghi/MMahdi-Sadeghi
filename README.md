@@ -1,16 +1,3 @@
-## Hi there 👋
-
-
-<h1 align="center">Hi, I'm [Your Name] 👋</h1>
-
-<h3 align="center">
-Chemical Engineering | Research | Process Simulation
-</h3>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F2027,100:203A43&height=3" width="100%" />
-</p>
-
 ## 👨‍🔬 About Me
 
 I'm a Chemical Engineering student/graduate interested in
