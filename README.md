@@ -29,11 +29,11 @@ analysis, process simulation, and engineering software.
 Here you can find a collection of my academic,
 research, and engineering projects.
 
-| Project | Description | Tools |
-|---|---|---|
-| [Simulation-Based Optimization of Cycle Pressure for Maximum Efficiency](YOUR_PROJECT_LINK) | rankine cycle | MATLAB |
-| [Two-Dimensional Heat Transfer Analysis in a Fin](YOUR_PROJECT_LINK) | Heat Transfer | MATLAB |
-| [Simulation-Based Optimization of Cycle Pressure for Maximum Efficiency](YOUR_PROJECT_LINK) | reheat Rankine cycle  | Aspen HYSYS |
+| Project | Tools |
+|---|---|
+| [Rankine Cycle Pressure Optimization for Maximum Efficiency](YOUR_PROJECT_LINK) | MATLAB |
+| [Two-Dimensional Heat Transfer Analysis in a Fin](YOUR_PROJECT_LINK) | MATLAB |
+| [Reheat Rankine Cycle Simulation and Pressure Optimization](YOUR_PROJECT_LINK) | Aspen HYSYS |
 
 ## 🔬 Research Interests
 
